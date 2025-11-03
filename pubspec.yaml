@@ -1,0 +1,133 @@
+name: altoqueplata
+description: "Altoqueplata is a cash loan app designed to offer users a fast and secure way to get money. Developed with Flutter, this app guarantees a smooth and consistent experience on both Android and iOS devices."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+  http: ^1.3.0
+  cached_network_image: ^3.4.1
+  json_serializable: ^6.9.4
+  url_launcher: ^6.0.10
+  font_awesome_flutter: ^10.1.0
+  package_info_plus: ^8.3.0
+#  intl_phone_number_input: ^0.7.4
+  shared_preferences: ^2.5.2
+  path: ^1.9.1
+  dio: ^5.8.0+1
+  flutter_secure_storage: ^9.2.4
+  intl: ^0.19.0
+  camera: ^0.11.1
+  path_provider: ^2.1.5
+  file_picker: ^9.2.3
+  dart_mappable: ^4.5.0
+  dotted_border: ^2.1.0
+  flutter_localizations:
+    sdk: flutter
+  permission_handler: ^12.0.0+1
+  provider: ^6.1.4
+  image: ^4.2.0
+  in_app_review: ^2.0.10
+  flutter_rating_bar: ^4.0.1
+  fluttertoast: ^8.2.12
+# ios
+  webview_flutter: ^4.11.0
+  webview_flutter_wkwebview: ^3.20.0
+
+  device_info_plus: ^11.4.0
+  battery_plus: ^6.2.1
+  sensors_plus: ^6.1.1
+
+  contacts_service: ^0.6.3
+#  sms_maintained: ^0.2.5
+#  call_log: ^5.0.5
+  geolocator: ^14.0.0
+  flutter_native_splash: ^2.4.6
+  photo_manager: ^3.6.4
+  network_info_plus: ^6.1.4
+  another_telephony: ^0.4.1
+  appsflyer_sdk: ^6.16.2
+  app_tracking_transparency: ^2.0.6+1
+  #  android
+#  telephony: ^0.2.0
+#  device_apps: ^2.2.0
+#  storage_info: ^1.0.0
+  device_uuid: ^0.0.4
+  geocoding: ^3.0.0
+
+flutter_launcher_icons:
+  ios: true
+  image_path_ios: "assets/icons/logo.png"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/bg_splash.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: scaleAspectFill
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.15
+  dart_mappable_builder: ^4.5.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+#    - assets/apps.json
+#flutter_icons:
+##  android: true
+#  ios: true
+#  web: true
+#  image_path: "assets/icons/logo.png"
+
+  #   - images/a_dot_ham.jpeg
+
+
+
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
